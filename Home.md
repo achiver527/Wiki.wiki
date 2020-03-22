@@ -9,4 +9,4 @@ Chinta Venkata Naga Gopi Samba Siva Reddy
 * Intermediate in Geetam junior college, Ongole
 * B.tech in GVPCE, Vizag
 ## Image
-<img src="ssr.jpg" width="200" height="200" >
+<img src="/ssr.jpg" width="200" height="200" >
