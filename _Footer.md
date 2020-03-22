@@ -1,1 +1,1 @@
-## Hardwork determines Success
+Hardwork determines Success
